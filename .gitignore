@@ -1,0 +1,26 @@
+# 접속 키·비밀 정보 (절대 올리지 않음)
+*.pem
+*.key
+*.ppk
+.env
+
+# 접속 안내 등 발표 자료
+*.ppt
+*.pptx
+
+# 기사 원문이 들어 있는 원본 데이터 (저작권·개인정보)
+*.csv
+!data/public/*.csv
+data/raw/*
+!data/raw/.gitkeep
+
+# 실행 기록
+*.log
+nohup.out
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

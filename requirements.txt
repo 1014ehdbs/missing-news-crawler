@@ -1,0 +1,10 @@
+# 기사 수집
+feedparser
+pandas
+trafilatura
+googlenewsdecoder
+
+# LLM 분류 (GPU 서버에서만 필요)
+torch
+transformers>=4.56
+accelerate
